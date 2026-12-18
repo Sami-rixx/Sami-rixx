@@ -53,9 +53,15 @@ These are validation captures of the README, not source assets used by the profi
 - **Inner Orbit:** inspected Kotlin source, tests, manifest and milestone documents on both development branches. The manifest declares no Internet permission. Referenced Actions run `47392507777` completed successfully; branch documentation—not an agent-run device test—is the basis for founder-reported M1–M8 acceptance. Local Android tests were **not run** because Java and an Android SDK are unavailable.
 - **Intelligence Console:** GitHub API and direct git access returned 403; the unauthenticated public URL returned 404. No implementation claim or public repository hyperlink is published.
 
+## Live GitHub verification
+
+- Branch `arena/62194fde-sami-rixx` at `40da4bffb6aabd273c41b64021096d78e79ca55a` returned HTTP 200; `main` remains unchanged at `2ea89219d2f465c5170a8383dd242d8ed8df290e`.
+- Live branch HTML contains **seven unique branch-aware raw SVG paths**, with image alt text and responsive `max-width: 100%` preserved.
+- The live README and all seven SVGs retrieved through `api.github.com` match the local files byte-for-byte by SHA-256. Evidence is recorded in `live-check.tsv`.
+
 ## Remaining limitations
 
-- **Live branch verification:** pending publication of this working branch. Local GitHub API sanitization and Chromium rendering passed, but the new relative SVG URLs still need to be checked on github.com after push.
+- **Raw-image browser verification:** direct `raw.githubusercontent.com` fetching failed in the sandbox with a TLS/egress error, so live image loading in a browser is not claimed. Live GitHub HTML/byte verification and local Chromium SVG rendering passed independently.
 - **Console access:** the requested repository could not be audited. Its LifeOS/BusinessOS/ExecutionOS/Intelligence Fabric model is presented only as user-supplied architecture direction.
 - **Contacts:** the baseline Möbius Muse website could not be fetched, the baseline LinkedIn URL returned 404, and email/social ownership could not be independently verified. Those links were omitted. GitHub name, company and Nairobi location were verified through the public GitHub API.
 - **Inner Orbit visuals:** no suitable physical-device screenshot is stored in the repository. The CI artifact download failed with a network EOF, so an original schematic is used and labeled as such. Physical M9 beta acceptance remains pending according to branch documentation.

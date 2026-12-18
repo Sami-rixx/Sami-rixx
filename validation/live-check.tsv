@@ -1,0 +1,12 @@
+check	result	evidence
+README.md	PASS	sha256=934374812e491be6bfed8dccc7a1a45c1898dfa0734efbcd546ab16f7dc2fb8a; local_match=True; bytes=11186
+assets/profile/hero.svg	PASS	sha256=c0347354186d6278521c9c1815f4432ec74b091bc797d6c115e14f71a8db6b22; local_match=True; bytes=4310
+assets/profile/ecosystem.svg	PASS	sha256=613e0262424debc6a7cb3ac432be327edea8c2e112d0eb0f787d6cf721ceb90c; local_match=True; bytes=5497
+assets/profile/project-console.svg	PASS	sha256=5f217a0c558e43807a3c46377fba61cc942c286c41d40f610692ac8211cc2740; local_match=True; bytes=3416
+assets/profile/project-blueprint.svg	PASS	sha256=47dfd321345302967d3a7c5af9c8da2981086bc2f7a2f7790d334fbb9579af89; local_match=True; bytes=3098
+assets/profile/project-inner-orbit.svg	PASS	sha256=08105191b0fcdf76d9ee1c79e7fdb96c5c48c722cf7646c33815486d999b1a50; local_match=True; bytes=5010
+assets/profile/project-marketing-intelligence.svg	PASS	sha256=7a9b09370cc4ad550e152858c811e22804c402ab35403327648a6315b766460c; local_match=True; bytes=3943
+assets/profile/closing.svg	PASS	sha256=c0e69676cc912ed5e62eece398575daecc4f5a86b1729277a93dbdf161076a4f; local_match=True; bytes=2207
+Live branch HTML image rewriting	PASS	7 unique branch-aware raw SVG paths; branch page HTTP 200; alt=7/7; width=7/7; max-width=7/7
+Direct raw.githubusercontent.com browser fetch	LIMITED	Sandbox TLS/egress failure; live image loading not claimed
+Main branch	PASS	Unchanged at 2ea89219d2f465c5170a8383dd242d8ed8df290e
