@@ -55,7 +55,7 @@ These are validation captures of the README, not source assets used by the profi
 
 ## Live GitHub verification
 
-- Branch `arena/62194fde-sami-rixx` at `40da4bffb6aabd273c41b64021096d78e79ca55a` returned HTTP 200; `main` remains unchanged at `2ea89219d2f465c5170a8383dd242d8ed8df290e`.
+- Live verification was executed against profile content commit `40da4bffb6aabd273c41b64021096d78e79ca55a` (HTTP 200). Later commits alter validation documentation only; `main` remains unchanged at `2ea89219d2f465c5170a8383dd242d8ed8df290e`.
 - Live branch HTML contains **seven unique branch-aware raw SVG paths**, with image alt text and responsive `max-width: 100%` preserved.
 - The live README and all seven SVGs retrieved through `api.github.com` match the local files byte-for-byte by SHA-256. Evidence is recorded in `live-check.tsv`.
 
