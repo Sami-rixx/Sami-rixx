@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">From Kenya to the world</title>
+  <desc id="desc">Building systems that make meaningful ideas inevitable. Möbius Muse — Making Ideas Inevitable.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B12"/>
+      <stop offset="0.55" stop-color="#101725"/>
+      <stop offset="1" stop-color="#0A2463"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A2463"/>
+      <stop offset="0.5" stop-color="#F2F4F8"/>
+      <stop offset="1" stop-color="#A5AFBF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#273248" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="340" fill="url(#bg)"/>
+  <rect width="800" height="340" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="338" fill="none" stroke="#273248" stroke-width="2"/>
+  <g transform="translate(400 58)">
+    <path d="M-46 0C-46-25-20-25 0 0C20 25 46 25 46 0C46-25 20-25 0 0C-20 25-46 25-46 0Z" fill="none" stroke="url(#ribbon)" stroke-width="9" stroke-linecap="round"/>
+    <circle r="3.5" fill="#D8B65C"/>
+  </g>
+  <text x="400" y="116" text-anchor="middle" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="3">THE JOURNEY CONTINUES</text>
+  <text x="400" y="178" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="43">FROM KENYA TO THE WORLD.</text>
+  <text x="400" y="222" text-anchor="middle" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="22">Building systems that make meaningful ideas inevitable.</text>
+  <rect x="360" y="248" width="80" height="2" fill="#D8B65C"/>
+  <text x="400" y="294" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17" letter-spacing="2">MÖBIUS MUSE / MAKING IDEAS INEVITABLE</text>
+</svg>

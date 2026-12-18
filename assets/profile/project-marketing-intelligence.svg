@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+  <title id="title">Möbius Marketing Intelligence human-controlled workflow</title>
+  <desc id="desc">Research, strategy, creation, checking, evidence and learning feed a central human review gate. Samuel decides; nothing auto-posts.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#273248" stroke-width="1" opacity="0.3"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#A5AFBF"/>
+    </marker>
+  </defs>
+  <rect width="800" height="400" fill="#080B12"/>
+  <rect width="800" height="400" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="398" fill="none" stroke="#273248" stroke-width="2"/>
+  <text x="40" y="50" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="1">MARKETING INTELLIGENCE</text>
+  <text x="760" y="49" text-anchor="end" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="1">HUMAN REVIEW</text>
+
+  <path d="M480 195H548" fill="none" stroke="#A5AFBF" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#101725" stroke="#273248" stroke-width="2">
+    <rect x="40" y="92" width="130" height="72" rx="14"/>
+    <rect x="185" y="92" width="130" height="72" rx="14"/>
+    <rect x="330" y="92" width="130" height="72" rx="14"/>
+    <rect x="40" y="226" width="130" height="72" rx="14"/>
+    <rect x="185" y="226" width="130" height="72" rx="14"/>
+    <rect x="330" y="226" width="130" height="72" rx="14"/>
+  </g>
+  <g fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+    <text x="105" y="135">RESEARCH</text>
+    <text x="250" y="135">STRATEGY</text>
+    <text x="395" y="135">CREATE</text>
+    <text x="105" y="269">CHECK</text>
+    <text x="250" y="269">EVIDENCE</text>
+    <text x="395" y="269">LEARN</text>
+  </g>
+  <g fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="14" text-anchor="middle">
+    <text x="105" y="154">01 / NOTES</text>
+    <text x="250" y="154">02 / PLAN</text>
+    <text x="395" y="154">03 / DRAFT</text>
+    <text x="105" y="288">04 / RUBRIC</text>
+    <text x="250" y="288">05 / CLAIMS</text>
+    <text x="395" y="288">06 / EDITS</text>
+  </g>
+  <path d="M105 164V226M250 164V226M395 164V226" fill="none" stroke="#273248" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <rect x="560" y="92" width="200" height="206" rx="22" fill="#0A2463" stroke="#D8B65C" stroke-width="2"/>
+  <circle cx="660" cy="132" r="10" fill="#D8B65C"/>
+  <text x="660" y="182" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="30">SAMUEL</text>
+  <text x="660" y="218" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3">DECIDES</text>
+  <path d="M610 238H710" fill="none" stroke="#D8B65C" stroke-width="2"/>
+  <text x="660" y="270" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="14">NOTHING</text>
+  <text x="660" y="289" text-anchor="middle" fill="#F2F4F8" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="14">AUTO-POSTS</text>
+  <text x="40" y="356" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="1">STRICT SCHEMAS / CLAIMS REGISTRY / DETERMINISTIC LINTS</text>
+  <text x="40" y="380" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="17">Approval is not publication. Publishing remains a human act.</text>
+</svg>

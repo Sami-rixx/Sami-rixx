@@ -1,0 +1,196 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 1000,
+    "mobile": false,
+    "httpStatus": 200,
+    "title": "Samuel Kariuki — Profile README validation",
+    "viewportWidth": 1440,
+    "documentWidth": 1440,
+    "documentHeight": 9096,
+    "horizontalOverflow": false,
+    "images": [
+      {
+        "src": "assets/profile/hero.svg",
+        "alt": "Samuel Kariuki — Founder and Independent Builder. Building intelligent systems. Making ideas inevitable. Möbius Muse, Kenya.",
+        "complete": true,
+        "naturalWidth": 1200,
+        "naturalHeight": 540,
+        "renderedWidth": 896,
+        "renderedHeight": 404
+      },
+      {
+        "src": "assets/profile/ecosystem.svg",
+        "alt": "Möbius Muse ecosystem connecting Möbius Blueprint, Möbius Creative Wear and Möbius Intelligence Academy.",
+        "complete": true,
+        "naturalWidth": 720,
+        "naturalHeight": 1240,
+        "renderedWidth": 720,
+        "renderedHeight": 1239
+      },
+      {
+        "src": "assets/profile/project-console.svg",
+        "alt": "Architecture direction for Möbius Intelligence Console: LifeOS, BusinessOS, ExecutionOS and Intelligence Fabric.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 800,
+        "renderedHeight": 401
+      },
+      {
+        "src": "assets/profile/project-blueprint.svg",
+        "alt": "Möbius Blueprint pipeline: Web Intake, GateChecker and Workload Balancer, with Timetable Generator shown as an unverified next stage.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 800,
+        "renderedHeight": 401
+      },
+      {
+        "src": "assets/profile/project-inner-orbit.svg",
+        "alt": "Original schematic, not a device screenshot, of the Inner Orbit native Android floating affirmation island with offline local storage and simulated glass.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 800,
+        "renderedHeight": 401
+      },
+      {
+        "src": "assets/profile/project-marketing-intelligence.svg",
+        "alt": "Möbius Marketing Intelligence workflow: research, strategy, creation, checking, evidence and learning feed a human review gate where Samuel decides; nothing auto-posts.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 800,
+        "renderedHeight": 401
+      },
+      {
+        "src": "assets/profile/closing.svg",
+        "alt": "From Kenya to the world. Building systems that make meaningful ideas inevitable. Möbius Muse — Making Ideas Inevitable.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 340,
+        "renderedWidth": 800,
+        "renderedHeight": 341
+      }
+    ],
+    "brokenImages": [],
+    "oversizedImages": [],
+    "missingAlt": [],
+    "internalLinks": [
+      {
+        "href": "#the-larger-vision",
+        "targetExists": true
+      },
+      {
+        "href": "#featured-engineering-projects",
+        "targetExists": true
+      },
+      {
+        "href": "#the-larger-vision",
+        "targetExists": true
+      }
+    ],
+    "brokenInternalLinks": [],
+    "externalRequests": [],
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "mobile": true,
+    "httpStatus": 200,
+    "title": "Samuel Kariuki — Profile README validation",
+    "viewportWidth": 390,
+    "documentWidth": 390,
+    "documentHeight": 10426,
+    "horizontalOverflow": false,
+    "images": [
+      {
+        "src": "assets/profile/hero.svg",
+        "alt": "Samuel Kariuki — Founder and Independent Builder. Building intelligent systems. Making ideas inevitable. Möbius Muse, Kenya.",
+        "complete": true,
+        "naturalWidth": 1200,
+        "naturalHeight": 540,
+        "renderedWidth": 358,
+        "renderedHeight": 162
+      },
+      {
+        "src": "assets/profile/ecosystem.svg",
+        "alt": "Möbius Muse ecosystem connecting Möbius Blueprint, Möbius Creative Wear and Möbius Intelligence Academy.",
+        "complete": true,
+        "naturalWidth": 720,
+        "naturalHeight": 1240,
+        "renderedWidth": 358,
+        "renderedHeight": 615
+      },
+      {
+        "src": "assets/profile/project-console.svg",
+        "alt": "Architecture direction for Möbius Intelligence Console: LifeOS, BusinessOS, ExecutionOS and Intelligence Fabric.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 358,
+        "renderedHeight": 180
+      },
+      {
+        "src": "assets/profile/project-blueprint.svg",
+        "alt": "Möbius Blueprint pipeline: Web Intake, GateChecker and Workload Balancer, with Timetable Generator shown as an unverified next stage.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 358,
+        "renderedHeight": 180
+      },
+      {
+        "src": "assets/profile/project-inner-orbit.svg",
+        "alt": "Original schematic, not a device screenshot, of the Inner Orbit native Android floating affirmation island with offline local storage and simulated glass.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 358,
+        "renderedHeight": 180
+      },
+      {
+        "src": "assets/profile/project-marketing-intelligence.svg",
+        "alt": "Möbius Marketing Intelligence workflow: research, strategy, creation, checking, evidence and learning feed a human review gate where Samuel decides; nothing auto-posts.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 400,
+        "renderedWidth": 358,
+        "renderedHeight": 180
+      },
+      {
+        "src": "assets/profile/closing.svg",
+        "alt": "From Kenya to the world. Building systems that make meaningful ideas inevitable. Möbius Muse — Making Ideas Inevitable.",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 340,
+        "renderedWidth": 358,
+        "renderedHeight": 153
+      }
+    ],
+    "brokenImages": [],
+    "oversizedImages": [],
+    "missingAlt": [],
+    "internalLinks": [
+      {
+        "href": "#the-larger-vision",
+        "targetExists": true
+      },
+      {
+        "href": "#featured-engineering-projects",
+        "targetExists": true
+      },
+      {
+        "href": "#the-larger-vision",
+        "targetExists": true
+      }
+    ],
+    "brokenInternalLinks": [],
+    "externalRequests": [],
+    "errors": []
+  }
+]

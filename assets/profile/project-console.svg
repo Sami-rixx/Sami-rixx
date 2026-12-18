@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+  <title id="title">Möbius Intelligence Console architecture direction</title>
+  <desc id="desc">Four connected architectural layers: LifeOS for personal operations, BusinessOS for company operations, ExecutionOS for coordinated execution, and Intelligence Fabric for persistent knowledge.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#273248" stroke-width="1" opacity="0.32"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B12"/>
+      <stop offset="1" stop-color="#101725"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <rect width="800" height="400" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="398" fill="none" stroke="#273248" stroke-width="2"/>
+  <text x="40" y="50" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="1">INTELLIGENCE CONSOLE</text>
+  <text x="760" y="49" text-anchor="end" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="1">ARCHITECTURE DIRECTION</text>
+  <path d="M54 118V322" fill="none" stroke="#273248" stroke-width="2"/>
+
+  <circle cx="54" cy="118" r="5" fill="#A5AFBF"/>
+  <rect x="80" y="90" width="640" height="56" rx="12" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="112" y="125" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23" font-weight="700">LifeOS</text>
+  <text x="688" y="124" text-anchor="end" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18">PERSONAL</text>
+
+  <circle cx="54" cy="186" r="5" fill="#A5AFBF"/>
+  <rect x="80" y="158" width="640" height="56" rx="12" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="112" y="193" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23" font-weight="700">BusinessOS</text>
+  <text x="688" y="192" text-anchor="end" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18">COMPANY</text>
+
+  <circle cx="54" cy="254" r="5" fill="#A5AFBF"/>
+  <rect x="80" y="226" width="640" height="56" rx="12" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="112" y="261" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23" font-weight="700">ExecutionOS</text>
+  <text x="688" y="260" text-anchor="end" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18">EXECUTION</text>
+
+  <circle cx="54" cy="322" r="5" fill="#D8B65C"/>
+  <rect x="80" y="294" width="640" height="56" rx="12" fill="#0A2463" stroke="#D8B65C" stroke-width="2"/>
+  <text x="112" y="329" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Intelligence Fabric</text>
+  <text x="688" y="328" text-anchor="end" fill="#F2F4F8" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="18">KNOWLEDGE</text>
+  <text x="40" y="380" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="1">VISION / NOT OPERATIONAL COMPLETION</text>
+</svg>
