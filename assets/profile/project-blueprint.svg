@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+  <title id="title">Möbius Blueprint engineering pipeline</title>
+  <desc id="desc">Web Intake connects to GateChecker, then Workload Balancer. Timetable Generator is shown as a dashed next stage rather than an implemented capability.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#273248" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="400" fill="#080B12"/>
+  <rect width="800" height="400" fill="url(#grid)"/>
+  <rect x="1" y="1" width="798" height="398" fill="none" stroke="#273248" stroke-width="2"/>
+  <text x="40" y="52" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="1">MÖBIUS BLUEPRINT</text>
+  <text x="760" y="50" text-anchor="end" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="1">VALIDATE FIRST</text>
+
+  <path d="M350 155H432M575 205V242M442 307H368" fill="none" stroke="#A5AFBF" stroke-width="2"/>
+  <path d="M442 155L430 148V162ZM575 252L568 240H582ZM358 307L370 300V314Z" fill="#A5AFBF"/>
+  <rect x="50" y="105" width="300" height="100" rx="18" fill="#0A2463" stroke="#273248" stroke-width="2"/>
+  <text x="78" y="143" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17">01 / CAPTURE</text>
+  <text x="78" y="180" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Web Intake</text>
+
+  <rect x="450" y="105" width="300" height="100" rx="18" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="478" y="143" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17">02 / VALIDATE</text>
+  <text x="478" y="180" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="25" font-weight="700">GateChecker</text>
+
+  <rect x="450" y="255" width="300" height="100" rx="18" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="478" y="293" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17">03 / ASSIGN</text>
+  <text x="478" y="330" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Workload Balancer</text>
+
+  <rect x="50" y="255" width="300" height="100" rx="18" fill="#101725" fill-opacity="0.5" stroke="#D8B65C" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="78" y="293" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="17">04 / NEXT STAGE</text>
+  <text x="78" y="326" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Timetable Generator</text>
+  <text x="40" y="386" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="1">CANONICAL DATA / DETERMINISTIC RULES</text>
+</svg>

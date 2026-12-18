@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1240" viewBox="0 0 720 1240" role="img" aria-labelledby="title desc">
+  <title id="title">The Möbius Muse ecosystem</title>
+  <desc id="desc">Möbius Muse connects three emerging initiatives: Möbius Blueprint for education software and operations, Möbius Creative Wear for creative and apparel work, and Möbius Intelligence Academy for practical AI learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101725"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A5AFBF"/>
+      <stop offset="0.5" stop-color="#F2F4F8"/>
+      <stop offset="1" stop-color="#0A2463"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#273248" stroke-width="1" opacity="0.28"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="1240" fill="url(#bg)"/>
+  <rect width="720" height="1240" fill="url(#grid)"/>
+  <rect x="1" y="1" width="718" height="1238" fill="none" stroke="#273248" stroke-width="2"/>
+  <text x="70" y="62" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="2">02 / THE LARGER VISION</text>
+  <text x="650" y="62" text-anchor="end" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="14">ECOSYSTEM / 01</text>
+
+  <rect x="80" y="104" width="560" height="176" rx="24" fill="#0A2463" stroke="#273248" stroke-width="2"/>
+  <g transform="translate(166 192)">
+    <circle r="55" fill="none" stroke="#273248"/>
+    <path d="M-42 0C-42-24-19-24 0 0C19 24 42 24 42 0C42-24 19-24 0 0C-19 24-42 24-42 0Z" fill="none" stroke="url(#ribbon)" stroke-width="10" stroke-linecap="round"/>
+    <circle r="3" fill="#D8B65C"/>
+  </g>
+  <text x="246" y="178" fill="#F2F4F8" font-family="'DejaVu Serif', Georgia, 'Times New Roman', serif" font-size="38">MÖBIUS MUSE</text>
+  <text x="246" y="220" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="22">Making Ideas Inevitable.</text>
+
+  <path d="M360 280V326H38V1080" fill="none" stroke="#273248" stroke-width="2"/>
+  <path d="M38 490H70M38 760H70M38 1030H70" fill="none" stroke="#273248" stroke-width="2"/>
+  <circle cx="38" cy="490" r="5" fill="#D8B65C"/>
+  <circle cx="38" cy="760" r="5" fill="#A5AFBF"/>
+  <circle cx="38" cy="1030" r="5" fill="#A5AFBF"/>
+
+  <rect x="70" y="380" width="580" height="220" rx="20" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="104" y="426" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="2">01 / EDUCATION SYSTEMS</text>
+  <text x="104" y="478" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="32" font-weight="700">MÖBIUS BLUEPRINT</text>
+  <text x="104" y="522" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23">Education-focused software and</text>
+  <text x="104" y="552" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23">operational solutions.</text>
+  <text x="104" y="580" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="1">ACTIVE ENGINEERING WORK</text>
+
+  <rect x="70" y="650" width="580" height="220" rx="20" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="104" y="696" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="2">02 / CREATIVE DIVISION</text>
+  <text x="104" y="748" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="32" font-weight="700">MÖBIUS CREATIVE WEAR</text>
+  <text x="104" y="792" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23">The creative and apparel</text>
+  <text x="104" y="822" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="23">division of the brand.</text>
+  <text x="104" y="850" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="1">BRAND DIRECTION</text>
+
+  <rect x="70" y="920" width="580" height="220" rx="20" fill="#101725" stroke="#273248" stroke-width="2"/>
+  <text x="104" y="966" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="16" letter-spacing="2">03 / LEARNING INITIATIVE</text>
+  <text x="104" y="1014" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="29" font-weight="700">MÖBIUS INTELLIGENCE</text>
+  <text x="104" y="1050" fill="#F2F4F8" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="29" font-weight="700">ACADEMY</text>
+  <text x="104" y="1084" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="21">Practical AI thinking and application</text>
+  <text x="104" y="1112" fill="#A5AFBF" font-family="'DejaVu Sans', Arial, Helvetica, sans-serif" font-size="21">for learners.</text>
+
+  <text x="70" y="1190" fill="#A5AFBF" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15" letter-spacing="1">ONE BRAND / MANY INITIATIVES</text>
+  <text x="650" y="1190" text-anchor="end" fill="#D8B65C" font-family="'DejaVu Sans Mono', 'Courier New', monospace" font-size="15">STILL BECOMING</text>
+</svg>
